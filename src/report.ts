@@ -66,7 +66,7 @@ function siteHead(): string {
       name: 'chapter-and-verse',
       description:
         'Checks an LLM-generated scripture study plan against a public-domain Bible index, and reports every claim it cannot confirm.',
-      codeRepository: 'https://github.com/VadneyK/chapter-and-verse',
+      codeRepository: 'https://github.com/open-scripture-systems/chapter-and-verse',
       programmingLanguage: 'TypeScript',
       license: 'https://opensource.org/license/mit',
       isAccessibleForFree: true,
@@ -367,7 +367,7 @@ ${siteHead()}
 
   <div class="about">
     <p><strong>What this page is.</strong> A sample report from
-    <a href="https://github.com/VadneyK/chapter-and-verse">chapter-and-verse</a>, a free tool
+    <a href="https://github.com/open-scripture-systems/chapter-and-verse">chapter-and-verse</a>, a free tool
     that checks the scripture claims in a study plan against the Berean Standard Bible:
     does the verse exist, does the chapter go that far, and are the quoted words really
     at that reference. This plan was written to slip lies past a checker, so most of it fails on

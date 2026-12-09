@@ -4,8 +4,8 @@ Everything the submission needs, in one file. Draft. Kentaro submits; I do not.
 
 - Deadline: **2026-10-30, 10:00 PDT**
 - Track: **Best Apps and Agents**
-- Repo: https://github.com/VadneyK/chapter-and-verse (public, MIT)
-- Demo: https://vadneyk.github.io/chapter-and-verse/
+- Repo: https://github.com/open-scripture-systems/chapter-and-verse (public, MIT)
+- Demo: https://open-scripture-systems.github.io/chapter-and-verse/
 - Video: not filmed. Under three minutes, public on YouTube.
 
 ## Which requirements are met, and which are not
