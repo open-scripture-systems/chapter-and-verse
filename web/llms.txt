@@ -6,15 +6,15 @@ The demo page is a sample report. The plan in it was written to slip false claim
 
 ## Pages
 
-- [Sample verification report](https://vadneyk.github.io/chapter-and-verse/): the claim beside the text it was checked against, for each item
-- [The report as JSON](https://vadneyk.github.io/chapter-and-verse/verify-report.json): the same result as data
-- [The plan that was checked](https://vadneyk.github.io/chapter-and-verse/plan.json): the adversarial study plan
+- [Sample verification report](https://open-scripture-systems.github.io/chapter-and-verse/): the claim beside the text it was checked against, for each item
+- [The report as JSON](https://open-scripture-systems.github.io/chapter-and-verse/verify-report.json): the same result as data
+- [The plan that was checked](https://open-scripture-systems.github.io/chapter-and-verse/plan.json): the adversarial study plan
 
 ## Source and docs
 
-- [README](https://github.com/VadneyK/chapter-and-verse#readme): what it does, who it is for, how to run it
-- [Data licenses](https://github.com/VadneyK/chapter-and-verse/blob/main/DATA-LICENSES.md): the two outside sources, quoted in full with the date read
-- [Source code](https://github.com/VadneyK/chapter-and-verse): TypeScript, MIT license
+- [README](https://github.com/open-scripture-systems/chapter-and-verse#readme): what it does, who it is for, how to run it
+- [Data licenses](https://github.com/open-scripture-systems/chapter-and-verse/blob/main/DATA-LICENSES.md): the two outside sources, quoted in full with the date read
+- [Source code](https://github.com/open-scripture-systems/chapter-and-verse): TypeScript, MIT license
 
 ## Optional
 

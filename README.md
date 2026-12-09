@@ -32,7 +32,7 @@ goes online: it sends your request to the model provider you configure.
   [Daily reading and review](#daily-reading-and-review)).
 
 You need Node.js and a terminal. The web page at
-https://vadneyk.github.io/chapter-and-verse/ is a sample report, not an app.
+https://open-scripture-systems.github.io/chapter-and-verse/ is a sample report, not an app.
 
 ## What it does not do
 
@@ -349,7 +349,7 @@ directly" guard never fires and every import of the library re-runs the demo.
 - [docs/nebius.md](docs/nebius.md) covers the Nebius x NVIDIA entry: how Nemotron and
   Token Factory are used, and what is not yet true.
 - A live report, built by the same commands this README gives, is published at
-  https://vadneyk.github.io/chapter-and-verse/ on every push.
+  https://open-scripture-systems.github.io/chapter-and-verse/ on every push.
 
 Both documents say plainly which sections cannot be written yet and why, rather than
 filling them with plausible text. That is the same standard the verifier holds a study

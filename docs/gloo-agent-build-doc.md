@@ -5,8 +5,8 @@
 Draft. Kentaro submits; I do not. Sections marked **NEEDS KENTARO** cannot be
 written from this machine.
 
-- Repo: https://github.com/VadneyK/chapter-and-verse (public, MIT)
-- Live report: https://vadneyk.github.io/chapter-and-verse/
+- Repo: https://github.com/open-scripture-systems/chapter-and-verse (public, MIT)
+- Live report: https://open-scripture-systems.github.io/chapter-and-verse/
 - Data terms: [DATA-LICENSES.md](../DATA-LICENSES.md)
 
 ---
@@ -298,7 +298,7 @@ omission: this system produces no interpretation to mark.
 ## 8. Reproduction
 
 ```bash
-git clone https://github.com/VadneyK/chapter-and-verse
+git clone https://github.com/open-scripture-systems/chapter-and-verse
 cd chapter-and-verse
 npm install
 npm run build-index   # from the two files committed in sources/
