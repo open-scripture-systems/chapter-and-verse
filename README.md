@@ -374,7 +374,3 @@ it asks whether you would like help and leaves room for how to reach you.
 
 MIT, see [LICENSE](LICENSE). The data terms are separate and travel with the
 built index; see [DATA-LICENSES.md](DATA-LICENSES.md).
-
-## 日本語
-
-聖書の学びの計画を書くエージェントと、その中の事実をすべてパブリックドメインの聖書の索引で確かめる検証ツールです。
